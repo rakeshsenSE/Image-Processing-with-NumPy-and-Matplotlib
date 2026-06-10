@@ -21,7 +21,9 @@ A lightweight Python project that demonstrates core image processing operations 
 
 | Original Image | Flipped Image | Grayscale Image |
 | :---: | :---: | :---: |
-| ![Original](image.jpeg) | ![Flipped](flipped_screenshot_url_here) | ![Grayscale](grayscale_screenshot_url_here) |
+| ![Original](image.jpeg) | ![Flipped](<img width="406" height="754" alt="Screenshot 2026-06-11 005059" src="https://github.com/user-attachments/assets/a98477fc-2e72-4073-9bef-7f2543c4a6ba" />
+) | ![Grayscale](<img width="407" height="753" alt="Screenshot 2026-06-11 005136" src="https://github.com/user-attachments/assets/a959bb46-a9bd-4126-8cce-ec8d593b34d3" />
+) |
 
 *(Tip: Place your actual output screenshots or collage in the repository and update the image paths above so recruiters can see your work instantly!)*
 
@@ -40,5 +42,6 @@ Follow these simple steps to set up and run the project locally:
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+git clone [https://github.com/rakeshsenSE/Image Processing with NumPy and Matplotlib<img width="406" height="754" alt="Screenshot 2026-06-11 005059" src="https://github.com/user-attachments/assets/cd4a1b06-5d50-45bb-b053-6ebc381de821" />
+.git](https://github.com/your-username/your-repo-name.git)
 cd your-repo-name
