@@ -21,9 +21,9 @@ A lightweight Python project that demonstrates core image processing operations 
 
 | Original Image | Flipped Image | Grayscale Image |
 | :---: | :---: | :---: |
-| ![Original](image.jpeg) | ![Flipped](<img width="406" height="754" alt="Screenshot 2026-06-11 005059" src="https://github.com/user-attachments/assets/a98477fc-2e72-4073-9bef-7f2543c4a6ba" />
-) | ![Grayscale](<img width="407" height="753" alt="Screenshot 2026-06-11 005136" src="https://github.com/user-attachments/assets/a959bb46-a9bd-4126-8cce-ec8d593b34d3" />
-) |
+| Original Image | Flipped Image | Grayscale Image |
+| :---: | :---: | :---: |
+| <img src="image.jpeg" width="300" /> | <img src="https://github.com/user-attachments/assets/a98477fc-2e72-4073-9bef-7f2543c4a6ba" width="300" /> | <img src="https://github.com/user-attachments/assets/a959bb46-a9bd-4126-8cce-ec8d593b34d3" width="300" /> |
 
 *(Tip: Place your actual output screenshots or collage in the repository and update the image paths above so recruiters can see your work instantly!)*
 
